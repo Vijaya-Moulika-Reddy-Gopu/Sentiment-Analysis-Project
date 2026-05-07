@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analysis</title>
+</head>
+
+<body>
+    <h1>IMDB Sentiment Analyzer 🎬</h1>
+
+    <form action="/predict" method="POST">
+        <textarea name="review" rows="6" cols="50"
+        placeholder="Enter movie review..."></textarea>
+        <br><br>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+        <h2>Result: {{ prediction }}</h2>
+    {% endif %}
+
+</body>
+</html>

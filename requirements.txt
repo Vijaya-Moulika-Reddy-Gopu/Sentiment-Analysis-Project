@@ -1,0 +1,6 @@
+flask
+pickle
+tensorflow
+numpy
+scikit-learn
+pandas
